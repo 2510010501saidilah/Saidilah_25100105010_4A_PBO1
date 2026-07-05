@@ -1,0 +1,4 @@
+UANG;DU001;Fajar;05-07-2026;Pendidikan;150000.0
+BARANG;DB001;Riza;05-07-2026;Beras;10;Baik
+UANG;DU002;Saidilah;06-07-2026;Kesehatan;200000.0
+BARANG;DB002;Jenna;08-07-2026;Sembako;5;Baik
